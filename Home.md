@@ -1,0 +1,1 @@
+This repository is a reflection of some of the prediction models I've built in R.
